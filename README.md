@@ -35,21 +35,8 @@ pip install -r requirements.txt
 
 On Google Colab, upload the zip, then run `!unzip coffee_project.zip` and `%cd coffee_project`. Set **Runtime → Change runtime type → T4 GPU**.
 
-## Step 2: (Optional) Run the course sections
 
-```bash
-python sections/01_tensors.py
-python sections/02_autograd.py
-python sections/03_linear_regression.py
-python sections/04_mlp_regression.py
-python sections/05_custom_modules.py
-python sections/06_fashion_mnist_classifier.py
-python sections/07_layers.py
-python sections/08_save_load_compile.py
-python sections/09_optuna.py
-```
-
-## Step 3: Train
+## Step 2: Train
 
 ```bash
 python train.py
@@ -57,7 +44,7 @@ python train.py
 
 Takes about 10 to 20 minutes on a T4 GPU. The best epoch is saved to `coffee_model.pt`.
 
-## Step 4: Test
+## Step 3: Test
 
 ```bash
 python test.py
@@ -65,7 +52,7 @@ python test.py
 
 This is the test accuracy. Write it in the report.
 
-## Step 5: Run the Agent
+## Step 4: Run the Agent
 
 ```bash
 python tests/make_demo_inputs.py   # optional: adds a broken file and a non-bean image
