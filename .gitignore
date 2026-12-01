@@ -1,0 +1,20 @@
+# Dataset (not ours to publish, users add it themselves)
+data/USK-Coffee/train/
+data/USK-Coffee/val/
+data/USK-Coffee/test/
+
+# Generated outputs
+output/
+new_beans/*
+!new_beans/README.md
+fashion_data/
+demo_weights.pt
+demo_torchscript.pt
+fashion_cnn_weights.pt
+fashion_cnn_torchscript.pt
+
+# Python and VS Code
+.venv/
+__pycache__/
+*.pyc
+.vscode/coffee_model.pt
